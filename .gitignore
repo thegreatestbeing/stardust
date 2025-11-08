@@ -1,0 +1,81 @@
+# =========================
+# Global ignores
+# =========================
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.old
+*.orig
+*.lock
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Rust (Backend)
+# Path: backend/
+# =========================
+/backend/target/
+/backend/debug/
+/backend/release/
+/backend/Cargo.lock
+/backend/**/*.rs.bk
+
+# IDE configs
+/backend/.idea/
+/backend/.vscode/
+
+# =========================
+# Next.js (Frontend)
+# Path: frontend/
+# =========================
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+/frontend/.vercel/
+/frontend/.turbo/
+/frontend/.swc/
+/frontend/.cache/
+/frontend/coverage/
+/frontend/dist/
+/frontend/build/
+/frontend/yarn-error.log
+/frontend/npm-debug.log*
+/frontend/pnpm-debug.log*
+
+# Environment and local configs
+/frontend/.env
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.production.local
+/frontend/.env.test.local
+
+# IDE configs
+/frontend/.idea/
+/frontend/.vscode/
+
+# =========================
+# Docker
+# =========================
+.docker/
+*.pid
+*.seed
+*.tar
+*.log
+
+# =========================
+# Miscellaneous
+# =========================
+.env
+.env.*
+!.env.example
+*.iml
+*.sw?
+
+# =========================
+# OS-specific
+# =========================
+*.DS_Store
