@@ -1,0 +1,80 @@
+syntax = "proto3";
+
+package products;
+
+service ProductService {
+  rpc CreateProduct(CreateProductRequest) returns (ProductResponse);
+  rpc GetProduct(GetProductRequest) returns (ProductResponse);
+  rpc ListProducts(ListProductsRequest) returns (ListProductsResponse);
+  rpc UpdateProduct(UpdateProductRequest) returns (ProductResponse);
+  rpc DeleteProduct(DeleteProductRequest) returns (DeleteProductResponse);
+  rpc GenerateBarcode(GenerateBarcodeRequest) returns (BarcodeResponse);
+}
+
+message CreateProductRequest {
+  string name = 1;
+  string description = 2;
+  double price = 3;
+  int32 quantity = 4;
+  string sku = 5;
+}
+
+message GetProductRequest {
+  string id = 1;
+}
+
+message ListProductsRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+}
+
+message UpdateProductRequest {
+  string id = 1;
+  optional string name = 2;
+  optional string description = 3;
+  optional double price = 4;
+  optional int32 quantity = 5;
+  optional string sku = 6;
+}
+
+message DeleteProductRequest {
+  string id = 1;
+}
+
+message ProductResponse {
+  Product product = 1;
+}
+
+message ListProductsResponse {
+  repeated Product products = 1;
+  int32 total = 2;
+  int32 page = 3;
+  int32 page_size = 4;
+}
+
+message Product {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+  double price = 4;
+  int32 quantity = 5;
+  string sku = 6;
+  string created_at = 7;
+  string updated_at = 8;
+}
+
+message DeleteProductResponse {
+  bool success = 1;
+}
+
+message GenerateBarcodeRequest {
+  string product_id = 1;
+  string format = 2; // e.g., "EAN13", "Code128"
+}
+
+message BarcodeResponse {
+  bytes barcode_image = 1;
+  string format = 2;
+  string value = 3;
+}
+

@@ -1,0 +1,3 @@
+cargo:rerun-if-changed=proto/auth.proto
+cargo:rerun-if-changed=proto/products.proto
+cargo:rerun-if-changed=proto

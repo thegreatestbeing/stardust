@@ -1,0 +1,11 @@
+E:\stardust\target\debug\deps\prost_derive-7d3c8e9535b139c4.d: C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\lib.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\mod.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\group.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\map.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\message.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\oneof.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\scalar.rs
+
+E:\stardust\target\debug\deps\prost_derive-7d3c8e9535b139c4.dll: C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\lib.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\mod.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\group.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\map.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\message.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\oneof.rs C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\scalar.rs
+
+C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\lib.rs:
+C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\mod.rs:
+C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\group.rs:
+C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\map.rs:
+C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\message.rs:
+C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\oneof.rs:
+C:\Users\knock\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-derive-0.12.6\src\field\scalar.rs:
